@@ -1,0 +1,20 @@
+{
+  "name": "energy-monitoring-backend",
+  "version": "1.0.0",
+  "description": "Backend system for Ravelware Energy Monitoring Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "sensor": "node sensor/simulator.js",
+    "receiver": "node receiver/mqtt-receiver.js",
+    "api": "node api/server.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.3.4",
+    "@influxdata/influxdb-client": "^1.33.0",
+    "pg": "^8.11.5"
+  },
+  "keywords": ["energy", "monitoring", "mqtt", "influxdb", "nodejs"],
+  "author": "Backend Developer Intern Test",
+  "license": "MIT"
+}
